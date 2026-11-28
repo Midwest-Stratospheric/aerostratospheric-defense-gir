@@ -141,21 +141,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -168.8,
-          -11.8
-        ]
-      },
-      "properties": {
-        "id": "EONET_26463",
-        "title": "Tropical Cyclone Xavier",
-        "categories": "Severe Storms"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -89.159329,
           31.099822
         ]
@@ -1500,7 +1485,22 @@
         "title": "Prescribed Fire D7 Butler West RX, Apache, Arizona",
         "categories": "Wildfires"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.811902,
+          34.127578
+        ]
+      },
+      "properties": {
+        "id": "EONET_24714",
+        "title": "Prescribed Fire D7 Brushy Mtn South RX, Apache, Arizona",
+        "categories": "Wildfires"
+      }
     }
   ],
-  "updated_utc": "2026-11-28T01:11:47.543659+00:00"
+  "updated_utc": "2026-11-28T15:10:03.318025+00:00"
 }

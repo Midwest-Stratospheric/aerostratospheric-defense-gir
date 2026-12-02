@@ -1,21 +1,22 @@
 {
   "schema": "gir.scientific_scorecard.v1",
-  "generated_at_utc": "2026-12-01T08:22:50Z",
+  "generated_at_utc": "2026-12-02T01:28:07Z",
   "tier": "open",
-  "completeness_pct": 93.3,
-  "sources_ok": 14,
+  "completeness_pct": 86.7,
+  "sources_ok": 13,
   "sources_total": 15,
   "freshness": {
-    "manifest_generated_at_utc": "2026-12-01T08:22:50.210009+00:00",
+    "manifest_generated_at_utc": "2026-12-02T01:28:06.963673+00:00",
     "age_hours": 0.0,
     "score": 100.0,
     "label": "fresh"
   },
   "integrity_pct": 100.0,
-  "composite_score": 97.0,
+  "composite_score": 94.0,
   "grade": "A",
   "failed_sources": [
-    "osm_military_landuse"
+    "eonet_events",
+    "eonet_geojson"
   ],
   "notes": [
     "Composite = 0.45·completeness + 0.30·freshness + 0.25·integrity",

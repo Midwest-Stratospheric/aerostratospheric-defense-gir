@@ -1,6 +1,6 @@
 # GIR graphs (git markup)
 
-_Generated 2026-12-02 01:28 UTC from open-tier data. Mermaid only — no image binaries._
+_Generated 2026-12-02 14:57 UTC from open-tier data. Mermaid only — no image binaries._
 
 Regenerate:
 
@@ -32,20 +32,20 @@ flowchart TB
 
 ## Daily ingest status
 
-**Last run:** `2026-12-02T01:28:06.963673+00:00` · **13/15 sources OK**
+**Last run:** `2026-12-02T14:57:16.769487+00:00` · **15/15 sources OK**
 
 ```mermaid
 pie showData
-  title Ingest sources OK vs failed (13/15)
-  "OK" : 13
-  "Failed or skipped" : 2
+  title Ingest sources OK vs failed (15/15)
+  "OK" : 15
+  "Failed or skipped" : 0
 ```
 
 | Source | Status |
 |--------|--------|
 | `uogw_anomalies` | OK |
-| `eonet_events` | FAIL |
-| `eonet_geojson` | FAIL |
+| `eonet_events` | OK |
+| `eonet_geojson` | OK |
 | `usgs_quakes` | OK |
 | `nws_alerts` | OK |
 | `sentinel2_stac` | OK |
@@ -66,25 +66,25 @@ Public anomaly flags (research-style). Not official emergency alerts.
 ```mermaid
 pie showData
   title UOGW counts by severity
-  "alert" : 3
-  "watch" : 2
+  "alert" : 4
+  "watch" : 4
   "info" : 0
 ```
 
 | alert | watch | info |
 |-------|-------|------|
-| 3 | 2 | 0 |
+| 4 | 4 | 0 |
 
 ## USGS earthquakes (M2.5+, past day)
 
-**Events:** 48
+**Events:** 49
 
 ```mermaid
 xychart-beta
   title "Quake count by magnitude band"
   x-axis ["2.5-3.4", "3.5-4.4", "4.5-5.4", "5.5+"]
-  y-axis "Count" 0 --> 19
-  bar [19, 19, 10, 0]
+  y-axis "Count" 0 --> 18
+  bar [17, 14, 18, 0]
 ```
 
 ## Public keyword-flagged airfields by country

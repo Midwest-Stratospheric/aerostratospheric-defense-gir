@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-01T08:22:50.210009+00:00",
-  "ok": 14,
+  "generated_at_utc": "2026-12-02T01:28:06.963673+00:00",
+  "ok": 13,
   "total": 15,
   "results": [
     {
@@ -16,33 +16,31 @@
     },
     {
       "source": "eonet_events",
-      "ok": true,
-      "file": "eonet_open_latest.json",
-      "events": 100
+      "ok": false,
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "source": "eonet_geojson",
-      "ok": true,
-      "file": "eonet_open_latest.geojson",
-      "features": 100
+      "ok": false,
+      "error": "HTTP Error 500: Internal Server Error"
     },
     {
       "source": "usgs_quakes",
       "ok": true,
       "file": "usgs_quakes_2.5_day_latest.geojson",
-      "features": 100
+      "features": 48
     },
     {
       "source": "nws_alerts",
       "ok": true,
       "file": "nws_active_alerts_latest.geojson",
-      "count": 267
+      "count": 383
     },
     {
       "source": "sentinel2_stac",
       "ok": true,
       "file": "sentinel2_search_latest.json",
-      "scenes": 8
+      "scenes": 6
     },
     {
       "source": "donki_cme",
@@ -78,12 +76,13 @@
       "source": "opensky_midwest",
       "ok": true,
       "file": "opensky_midwest_snapshot.geojson",
-      "count": 23
+      "count": 113
     },
     {
       "source": "osm_military_landuse",
-      "ok": false,
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "ok": true,
+      "file": "osm_military_landuse_il_sample.geojson",
+      "count": 10
     },
     {
       "source": "firms",

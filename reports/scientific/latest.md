@@ -1,6 +1,6 @@
-# GIR Scientific Features Digest — 2026-12-02
+# GIR Scientific Features Digest — 2026-12-03
 
-Generated: 2026-12-02T14:57:16Z
+Generated: 2026-12-03T06:28:47Z
 
 ## 1. Quality scorecard
 
@@ -11,7 +11,7 @@ Generated: 2026-12-02T14:57:16Z
 
 ## 2. Change detection
 
-- Composite score Δ 6.0
+- Composite score Δ 0.0
 - Status flips: 0
 - Count deltas: 0
 

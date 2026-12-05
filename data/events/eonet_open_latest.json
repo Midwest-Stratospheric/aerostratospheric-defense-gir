@@ -4,6 +4,241 @@
   "link": "https://eonet.gsfc.nasa.gov/api/v3/events",
   "events": [
     {
+      "id": "EONET_26868",
+      "title": "Tropical Cyclone Xavier",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+      "closed": null,
+      "categories": [
+        {
+          "id": "severeStorms",
+          "title": "Severe Storms"
+        }
+      ],
+      "sources": [
+        {
+          "id": "JTWC",
+          "url": "https://www.metoc.navy.mil/jtwc/products/sh0627.tcw"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 35.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-03T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            175.6,
+            -9.9
+          ]
+        },
+        {
+          "magnitudeValue": 45.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-03T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            174.8,
+            -10.3
+          ]
+        },
+        {
+          "magnitudeValue": 45.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-04T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            174.1,
+            -10.7
+          ]
+        },
+        {
+          "magnitudeValue": 40.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-04T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            172.7,
+            -10.9
+          ]
+        },
+        {
+          "magnitudeValue": 40.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-04T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            171.5,
+            -11.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_26869",
+      "title": "Tropical Cyclone Bertrand",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+      "closed": null,
+      "categories": [
+        {
+          "id": "severeStorms",
+          "title": "Severe Storms"
+        }
+      ],
+      "sources": [
+        {
+          "id": "JTWC",
+          "url": "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 40.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-03T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            91.1,
+            -5.9
+          ]
+        },
+        {
+          "magnitudeValue": 45.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-03T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            90,
+            -5.9
+          ]
+        },
+        {
+          "magnitudeValue": 60.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-03T18:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            89.3,
+            -5.8
+          ]
+        },
+        {
+          "magnitudeValue": 75.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-04T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            88.4,
+            -5.9
+          ]
+        },
+        {
+          "magnitudeValue": 85.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-04T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            87.8,
+            -5.4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_26866",
+      "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000541"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 620.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-02T08:15:00Z",
+          "type": "Point",
+          "coordinates": [
+            -86.753737,
+            31.0263
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_26865",
+      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 747.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-01T10:16:00Z",
+          "type": "Point",
+          "coordinates": [
+            -118.710841,
+            42.936235
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_26867",
+      "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26867",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 1297.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-01T08:58:00Z",
+          "type": "Point",
+          "coordinates": [
+            -95.249783,
+            29.156017
+          ]
+        }
+      ]
+    },
+    {
       "id": "EONET_26791",
       "title": "Wildfire Dugger, Cleburne, Alabama",
       "description": "5 Miles SE from Piedmont, AL",
@@ -2944,161 +3179,6 @@
           "coordinates": [
             -96.1063889,
             34.4136111
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24475",
-      "title": "Wildfire Tram Trail, Pushmataha, Oklahoma",
-      "description": "6 Miles NE from Rattan, OK",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24475",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-261089"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 660.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-14T16:52:00Z",
-          "type": "Point",
-          "coordinates": [
-            -95.3741667,
-            34.2822222
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24490",
-      "title": "Wildfire Bunker Fire, Calhoun, Arkansas",
-      "description": "2 Miles E from East Camden, AR",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24490",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-ARARS-100236"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 2832.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-14T14:22:00Z",
-          "type": "Point",
-          "coordinates": [
-            -92.5862323,
-            33.5744871
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24477",
-      "title": "Wildfire Black Kettle, Roger Mills, Oklahoma",
-      "description": "4 Miles SE from Roll, OK",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24477",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-261103"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 1526.5,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-14T13:07:00Z",
-          "type": "Point",
-          "coordinates": [
-            -99.6561111,
-            35.7588889
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24487",
-      "title": "Wildfire Davis Coulee, Big Horn, Montana",
-      "description": "9 Miles SW from Crow Agency, MT",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24487",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-MTCRA-261393"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 15470.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-14T11:43:00Z",
-          "type": "Point",
-          "coordinates": [
-            -107.6275,
-            45.5398
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24715",
-      "title": "Prescribed Fire D7 Rhoton Seep RX, Apache, Arizona",
-      "description": null,
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24715",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-AZASF-000947"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 2609.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-14T11:06:00Z",
-          "type": "Point",
-          "coordinates": [
-            -109.807526,
-            34.156645
           ]
         }
       ]

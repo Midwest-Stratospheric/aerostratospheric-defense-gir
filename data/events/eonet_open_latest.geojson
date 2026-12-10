@@ -6,8 +6,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          77.3,
-          1.4
+          -117.531232,
+          48.808126
+        ]
+      },
+      "properties": {
+        "id": "EONET_27005",
+        "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+        "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.3,
+          1.5
         ]
       },
       "properties": {
@@ -21,13 +36,43 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          169,
-          -11
+          -95.2637,
+          29.15425
         ]
       },
       "properties": {
-        "id": "EONET_26868",
-        "title": "Tropical Cyclone Xavier",
+        "id": "EONET_27006",
+        "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+        "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.212877,
+          48.44989
+        ]
+      },
+      "properties": {
+        "id": "EONET_27008",
+        "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+        "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78,
+          -8.3
+        ]
+      },
+      "properties": {
+        "id": "EONET_26869",
+        "title": "Tropical Cyclone Bertrand",
         "categories": "Severe Storms"
       }
     },
@@ -36,14 +81,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          79.3,
-          -7.6
+          -83.505467,
+          37.0913
         ]
       },
       "properties": {
-        "id": "EONET_26869",
-        "title": "Tropical Cyclone Bertrand",
-        "categories": "Severe Storms"
+        "id": "EONET_27009",
+        "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+        "categories": "Wildfires"
       }
     },
     {
@@ -193,6 +238,21 @@
       "properties": {
         "id": "EONET_26569",
         "title": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
+        "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.80795,
+          28.762433
+        ]
+      },
+      "properties": {
+        "id": "EONET_27007",
+        "title": "Prescribed Fire BBR FY 27 Hunter RX, Matagorda, Texas",
         "categories": "Wildfires"
       }
     },
@@ -1440,67 +1500,7 @@
         "title": "Wildfire BLUE LAKE, Indian River, Florida",
         "categories": "Wildfires"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.93066189,
-          32.42654762
-        ]
-      },
-      "properties": {
-        "id": "EONET_24485",
-        "title": "Wildfire Lobo, Eastland, Texas",
-        "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.616167,
-          37.5662
-        ]
-      },
-      "properties": {
-        "id": "EONET_24484",
-        "title": "Wildfire DOME, Mariposa, California",
-        "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -92.5861667,
-          33.5743333
-        ]
-      },
-      "properties": {
-        "id": "EONET_24502",
-        "title": "Wildfire Bunker Fire, Calhoun, Arkansas",
-        "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -97.653304,
-          31.848649
-        ]
-      },
-      "properties": {
-        "id": "EONET_24473",
-        "title": "Wildfire Hydra, Bosque, Texas",
-        "categories": "Wildfires"
-      }
     }
   ],
-  "updated_utc": "2026-12-10T07:23:46.113088+00:00"
+  "updated_utc": "2026-12-10T22:03:36.962541+00:00"
 }

@@ -4,6 +4,37 @@
   "link": "https://eonet.gsfc.nasa.gov/api/v3/events",
   "events": [
     {
+      "id": "EONET_27005",
+      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 1088.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-08T12:38:00Z",
+          "type": "Point",
+          "coordinates": [
+            -117.531232,
+            48.808126
+          ]
+        }
+      ]
+    },
+    {
       "id": "EONET_26968",
       "title": "Tropical Cyclone Kaani",
       "description": null,
@@ -91,96 +122,97 @@
             77.3,
             1.4
           ]
+        },
+        {
+          "magnitudeValue": 65.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-10T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            76.5,
+            1.5
+          ]
+        },
+        {
+          "magnitudeValue": 65.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-10T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            75.4,
+            1.5
+          ]
+        },
+        {
+          "magnitudeValue": 60.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-10T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            74.3,
+            1.5
+          ]
         }
       ]
     },
     {
-      "id": "EONET_26868",
-      "title": "Tropical Cyclone Xavier",
+      "id": "EONET_27006",
+      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
       "description": null,
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006",
       "closed": null,
       "categories": [
         {
-          "id": "severeStorms",
-          "title": "Severe Storms"
+          "id": "wildfires",
+          "title": "Wildfires"
         }
       ],
       "sources": [
         {
-          "id": "JTWC",
-          "url": "https://www.metoc.navy.mil/jtwc/products/sh0627.tcw"
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444"
         }
       ],
       "geometry": [
         {
-          "magnitudeValue": 35.0,
-          "magnitudeUnit": "kts",
-          "date": "2026-12-03T12:00:00Z",
+          "magnitudeValue": 1094.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-07T09:39:00Z",
           "type": "Point",
           "coordinates": [
-            175.6,
-            -9.9
+            -95.2637,
+            29.15425
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "EONET_27008",
+      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27008",
+      "closed": null,
+      "categories": [
         {
-          "magnitudeValue": 45.0,
-          "magnitudeUnit": "kts",
-          "date": "2026-12-03T18:00:00Z",
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 825.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-03T12:56:00Z",
           "type": "Point",
           "coordinates": [
-            174.8,
-            -10.3
-          ]
-        },
-        {
-          "magnitudeValue": 45.0,
-          "magnitudeUnit": "kts",
-          "date": "2026-12-04T00:00:00Z",
-          "type": "Point",
-          "coordinates": [
-            174.1,
-            -10.7
-          ]
-        },
-        {
-          "magnitudeValue": 40.0,
-          "magnitudeUnit": "kts",
-          "date": "2026-12-04T06:00:00Z",
-          "type": "Point",
-          "coordinates": [
-            172.7,
-            -10.9
-          ]
-        },
-        {
-          "magnitudeValue": 40.0,
-          "magnitudeUnit": "kts",
-          "date": "2026-12-04T12:00:00Z",
-          "type": "Point",
-          "coordinates": [
-            171.5,
-            -11.2
-          ]
-        },
-        {
-          "magnitudeValue": 40.0,
-          "magnitudeUnit": "kts",
-          "date": "2026-12-04T18:00:00Z",
-          "type": "Point",
-          "coordinates": [
-            170.5,
-            -11.3
-          ]
-        },
-        {
-          "magnitudeValue": 35.0,
-          "magnitudeUnit": "kts",
-          "date": "2026-12-05T00:00:00Z",
-          "type": "Point",
-          "coordinates": [
-            169,
-            -11
+            -117.212877,
+            48.44989
           ]
         }
       ]
@@ -472,6 +504,67 @@
           "coordinates": [
             79.3,
             -7.6
+          ]
+        },
+        {
+          "magnitudeValue": 95.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-10T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            79.1,
+            -7.8
+          ]
+        },
+        {
+          "magnitudeValue": 80.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-10T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            78.6,
+            -8.1
+          ]
+        },
+        {
+          "magnitudeValue": 80.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-10T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            78,
+            -8.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_27009",
+      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27009",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 2241.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-02T16:21:00Z",
+          "type": "Point",
+          "coordinates": [
+            -83.505467,
+            37.0913
           ]
         }
       ]
@@ -771,6 +864,37 @@
         {
           "id": "IRWIN",
           "url": "https://irwin.doi.gov/observer/incidents/2026-TXHGR-000422"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 1016.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-11-18T09:44:00Z",
+          "type": "Point",
+          "coordinates": [
+            -95.80795,
+            28.762433
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_27007",
+      "title": "Prescribed Fire BBR FY 27 Hunter RX, Matagorda, Texas",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27007",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBBR-000422"
         }
       ],
       "geometry": [
@@ -3355,130 +3479,6 @@
           "coordinates": [
             -80.7169444,
             27.7427778
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24485",
-      "title": "Wildfire Lobo, Eastland, Texas",
-      "description": "3 Miles NE from Cisco, TX",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24485",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-268583"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 658.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-15T14:12:00Z",
-          "type": "Point",
-          "coordinates": [
-            -98.93066189,
-            32.42654762
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24484",
-      "title": "Wildfire DOME, Mariposa, California",
-      "description": "1 Miles N from Wawona, CA",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24484",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-CAYNP-000100"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 1177.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-15T11:29:00Z",
-          "type": "Point",
-          "coordinates": [
-            -119.616167,
-            37.5662
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24502",
-      "title": "Wildfire Bunker Fire, Calhoun, Arkansas",
-      "description": "2 Miles E from East Camden, AR",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24502",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-ARARS-000000"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 2338.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-15T02:47:00Z",
-          "type": "Point",
-          "coordinates": [
-            -92.5861667,
-            33.5743333
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24473",
-      "title": "Wildfire Hydra, Bosque, Texas",
-      "description": "3 Miles S from Meridian, TX",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24473",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-268545"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 1100.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-14T18:19:00Z",
-          "type": "Point",
-          "coordinates": [
-            -97.653304,
-            31.848649
           ]
         }
       ]

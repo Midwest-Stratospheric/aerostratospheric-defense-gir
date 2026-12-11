@@ -22,13 +22,28 @@
         "type": "Point",
         "coordinates": [
           72.8,
-          2.1
+          2.3
         ]
       },
       "properties": {
         "id": "EONET_26968",
         "title": "Tropical Cyclone Kaani",
         "categories": "Severe Storms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.407,
+          2.781
+        ]
+      },
+      "properties": {
+        "id": "EONET_27010",
+        "title": "Karangtang Volcano, Indonesia",
+        "categories": "Volcanoes"
       }
     },
     {
@@ -66,8 +81,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          76.7,
-          -9
+          75.1,
+          -9.9
         ]
       },
       "properties": {
@@ -141,6 +156,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          169.447,
+          -19.532
+        ]
+      },
+      "properties": {
+        "id": "EONET_27068",
+        "title": "Yasur Volcano, Vanuatu",
+        "categories": "Volcanoes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.567703,
           33.877067
         ]
@@ -149,6 +179,21 @@
         "id": "EONET_26791",
         "title": "Wildfire Dugger, Cleburne, Alabama",
         "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.4233,
+          -6.1009
+        ]
+      },
+      "properties": {
+        "id": "EONET_27071",
+        "title": "Krakatau Volcano, Indonesia",
+        "categories": "Volcanoes"
       }
     },
     {
@@ -209,6 +254,21 @@
         "id": "EONET_26662",
         "title": "Wildfire White Oak Flat, Alleghany, Virginia",
         "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.43,
+          -22.846
+        ]
+      },
+      "properties": {
+        "id": "EONET_27011",
+        "title": "Pelorus Reef Volcano, Tonga",
+        "categories": "Volcanoes"
       }
     },
     {
@@ -509,6 +569,21 @@
         "id": "EONET_26258",
         "title": "Wildfire FOOT CREEK, Johnson, Wyoming",
         "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.95,
+          -7.942
+        ]
+      },
+      "properties": {
+        "id": "EONET_27072",
+        "title": "Tengger Caldera Volcano, Indonesia",
+        "categories": "Volcanoes"
       }
     },
     {
@@ -1425,82 +1500,7 @@
         "title": "Wildfire FLORISTON, Nevada, California",
         "categories": "Wildfires"
       }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -93.164867,
-          30.957333
-        ]
-      },
-      "properties": {
-        "id": "EONET_24499",
-        "title": "Prescribed Fire RX CALV BU 104-108, Vernon, Louisiana",
-        "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -100.3453084,
-          29.9328492
-        ]
-      },
-      "properties": {
-        "id": "EONET_24482",
-        "title": "Wildfire Clark, Edwards, Texas",
-        "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -98.9880556,
-          35.1580556
-        ]
-      },
-      "properties": {
-        "id": "EONET_24476",
-        "title": "Wildfire Calvary Creek, Washita, Oklahoma",
-        "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -100.7446997,
-          30.54096369
-        ]
-      },
-      "properties": {
-        "id": "EONET_24481",
-        "title": "Wildfire Dry River, Sutton, Texas",
-        "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.7169444,
-          27.7427778
-        ]
-      },
-      "properties": {
-        "id": "EONET_24478",
-        "title": "Wildfire BLUE LAKE, Indian River, Florida",
-        "categories": "Wildfires"
-      }
     }
   ],
-  "updated_utc": "2026-12-11T08:56:44.086516+00:00"
+  "updated_utc": "2026-12-11T22:57:42.931099+00:00"
 }

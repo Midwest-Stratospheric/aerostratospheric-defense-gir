@@ -172,6 +172,47 @@
             72.8,
             2.1
           ]
+        },
+        {
+          "magnitudeValue": 25.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-11T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            72.8,
+            2.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_27010",
+      "title": "Karangtang Volcano, Indonesia",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+      "closed": null,
+      "categories": [
+        {
+          "id": "volcanoes",
+          "title": "Volcanoes"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SIVolcano",
+          "url": "https://volcano.si.edu/volcano.cfm?vn=267020"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": null,
+          "magnitudeUnit": null,
+          "date": "2026-12-08T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            125.407,
+            2.781
+          ]
         }
       ]
     },
@@ -575,6 +616,26 @@
             76.7,
             -9
           ]
+        },
+        {
+          "magnitudeValue": 120.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-11T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            75.9,
+            -9.4
+          ]
+        },
+        {
+          "magnitudeValue": 125.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-11T12:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            75.1,
+            -9.9
+          ]
         }
       ]
     },
@@ -703,6 +764,37 @@
       ]
     },
     {
+      "id": "EONET_27068",
+      "title": "Yasur Volcano, Vanuatu",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27068",
+      "closed": null,
+      "categories": [
+        {
+          "id": "volcanoes",
+          "title": "Volcanoes"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SIVolcano",
+          "url": "https://volcano.si.edu/volcano.cfm?vn=257100"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": null,
+          "magnitudeUnit": null,
+          "date": "2026-11-30T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            169.447,
+            -19.532
+          ]
+        }
+      ]
+    },
+    {
       "id": "EONET_26791",
       "title": "Wildfire Dugger, Cleburne, Alabama",
       "description": "5 Miles SE from Piedmont, AL",
@@ -729,6 +821,37 @@
           "coordinates": [
             -85.567703,
             33.877067
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_27071",
+      "title": "Krakatau Volcano, Indonesia",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27071",
+      "closed": null,
+      "categories": [
+        {
+          "id": "volcanoes",
+          "title": "Volcanoes"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SIVolcano",
+          "url": "https://volcano.si.edu/volcano.cfm?vn=262000"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": null,
+          "magnitudeUnit": null,
+          "date": "2026-11-25T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            105.4233,
+            -6.1009
           ]
         }
       ]
@@ -853,6 +976,37 @@
           "coordinates": [
             -79.862117,
             37.8422
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_27011",
+      "title": "Pelorus Reef Volcano, Tonga",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27011",
+      "closed": null,
+      "categories": [
+        {
+          "id": "volcanoes",
+          "title": "Volcanoes"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SIVolcano",
+          "url": "https://volcano.si.edu/volcano.cfm?vn=243018"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": null,
+          "magnitudeUnit": null,
+          "date": "2026-11-20T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            -176.43,
+            -22.846
           ]
         }
       ]
@@ -1473,6 +1627,37 @@
           "coordinates": [
             -106.93255,
             44.318717
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_27072",
+      "title": "Tengger Caldera Volcano, Indonesia",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27072",
+      "closed": null,
+      "categories": [
+        {
+          "id": "volcanoes",
+          "title": "Volcanoes"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SIVolcano",
+          "url": "https://volcano.si.edu/volcano.cfm?vn=263310"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": null,
+          "magnitudeUnit": null,
+          "date": "2026-11-05T00:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            112.95,
+            -7.942
           ]
         }
       ]
@@ -3364,161 +3549,6 @@
           "coordinates": [
             -120.025216,
             39.394425
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24499",
-      "title": "Prescribed Fire RX CALV BU 104-108, Vernon, Louisiana",
-      "description": null,
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24499",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-LAKIF-000378"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 878.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-16T09:08:00Z",
-          "type": "Point",
-          "coordinates": [
-            -93.164867,
-            30.957333
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24482",
-      "title": "Wildfire Clark, Edwards, Texas",
-      "description": "10 Miles SW from Rock Springs, TX",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24482",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-268613"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 1523.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-16T00:29:00Z",
-          "type": "Point",
-          "coordinates": [
-            -100.3453084,
-            29.9328492
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24476",
-      "title": "Wildfire Calvary Creek, Washita, Oklahoma",
-      "description": "4 Miles E from Rocky, OK",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24476",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-261109"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 905.9,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-15T17:09:00Z",
-          "type": "Point",
-          "coordinates": [
-            -98.9880556,
-            35.1580556
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24481",
-      "title": "Wildfire Dry River, Sutton, Texas",
-      "description": "5 Miles SE from Sonora, TX",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24481",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-268594"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 8761.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-15T16:59:00Z",
-          "type": "Point",
-          "coordinates": [
-            -100.7446997,
-            30.54096369
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24478",
-      "title": "Wildfire BLUE LAKE, Indian River, Florida",
-      "description": "5 Miles W from FELLSMERE, FL",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24478",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-FLFLS-1600755"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 950.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-15T16:38:00Z",
-          "type": "Point",
-          "coordinates": [
-            -80.7169444,
-            27.7427778
           ]
         }
       ]

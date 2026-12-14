@@ -1,14 +1,894 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1797195518000,
+    "generated": 1797233080000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson",
     "title": "USGS Magnitude 2.5+ Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 50
+    "count": 49
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "236 km E of Inhambane, Mozambique",
+        "time": 1797230489746,
+        "updated": 1797233065040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u63f.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u63f",
+        "ids": ",us7000u63f,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 48,
+        "dmin": 8.509,
+        "rms": 0.58,
+        "gap": 120,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 236 km E of Inhambane, Mozambique"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7045,
+          -23.9656,
+          10
+        ]
+      },
+      "id": "us7000u63f"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "176 km W of Port McNeill, Canada",
+        "time": 1797229103575,
+        "updated": 1797232079106,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63e",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u63e.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 1.901,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u63e",
+        "ids": ",us7000u63e,",
+        "sources": ",us,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 67,
+        "dmin": 0.924,
+        "rms": 0.76,
+        "gap": 161,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 176 km W of Port McNeill, Canada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -129.5736,
+          50.7403,
+          10
+        ]
+      },
+      "id": "us7000u63e"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "108 km WNW of Gizo, Solomon Islands",
+        "time": 1797224158474,
+        "updated": 1797225125040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u639.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u639",
+        "ids": ",us7000u639,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 59,
+        "dmin": 4.309,
+        "rms": 0.7,
+        "gap": 64,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 108 km WNW of Gizo, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156.0153,
+          -7.5759,
+          95.477
+        ]
+      },
+      "id": "us7000u639"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 3.61,
+        "place": "128 km N of Isabela, Puerto Rico",
+        "time": 1797223900690,
+        "updated": 1797226687183,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr2026348000.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 200,
+        "net": "pr",
+        "code": "2026348000",
+        "ids": ",pr2026348000,",
+        "sources": ",pr,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 1.1975,
+        "rms": 0.25,
+        "gap": 248,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 3.6 - 128 km N of Isabela, Puerto Rico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.0403,
+          19.663,
+          32
+        ]
+      },
+      "id": "pr2026348000"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "2 km WNW of San Cosmo Albanese, Italy",
+        "time": 1797222920374,
+        "updated": 1797223769040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u631",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u631.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u631",
+        "ids": ",us7000u631,",
+        "sources": ",us,",
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 23,
+        "dmin": 0.597,
+        "rms": 0.7,
+        "gap": 100,
+        "magType": "mwr",
+        "type": "earthquake",
+        "title": "M 4.1 - 2 km WNW of San Cosmo Albanese, Italy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3928,
+          39.5949,
+          21.974
+        ]
+      },
+      "id": "us7000u631"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "South Sandwich Islands region",
+        "time": 1797217677988,
+        "updated": 1797218776040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u62v.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u62v",
+        "ids": ",us7000u62v,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 8.642,
+        "rms": 0.76,
+        "gap": 90,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.0963,
+          -60.3389,
+          10
+        ]
+      },
+      "id": "us7000u62v"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.9,
+        "place": "86 km ESE of Chiniak, Alaska",
+        "time": 1797217227625,
+        "updated": 1797217424669,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yrdlzz.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 129,
+        "net": "ak",
+        "code": "a2026yrdlzz",
+        "ids": ",aka2026yrdlzz,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 55,
+        "dmin": 1,
+        "rms": 0.7,
+        "gap": 219,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.9 - 86 km ESE of Chiniak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.06,
+          57.209,
+          13
+        ]
+      },
+      "id": "aka2026yrdlzz"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.86,
+        "place": "15 km NW of Pinnacles, CA",
+        "time": 1797214907590,
+        "updated": 1797218264040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477986.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 126,
+        "net": "nc",
+        "code": "75477986",
+        "ids": ",nc75477986,us7000u62p,",
+        "sources": ",nc,us,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 69,
+        "dmin": 0.04444,
+        "rms": 0.25,
+        "gap": 42,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.9 - 15 km NW of Pinnacles, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.262496948242,
+          36.6254997253418,
+          7.17000007629395
+        ]
+      },
+      "id": "nc75477986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.2,
+        "place": "77 km ENE of Hihifo, Tonga",
+        "time": 1797214163581,
+        "updated": 1797215360040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u62m.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 416,
+        "net": "us",
+        "code": "7000u62m",
+        "ids": ",us7000u62m,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 36,
+        "dmin": 2.2,
+        "rms": 1.11,
+        "gap": 126,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.2 - 77 km ENE of Hihifo, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.1255,
+          -15.6923,
+          10
+        ]
+      },
+      "id": "us7000u62m"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.99,
+        "place": "15 km NW of Pinnacles, CA",
+        "time": 1797214065530,
+        "updated": 1797217262040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477976",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477976.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 138,
+        "net": "nc",
+        "code": "75477976",
+        "ids": ",nc75477976,us7000u62l,",
+        "sources": ",nc,us,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "nst": 69,
+        "dmin": 0.04141,
+        "rms": 0.26,
+        "gap": 42,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 3.0 - 15 km NW of Pinnacles, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.266502380371,
+          36.6254997253418,
+          6.76999998092651
+        ]
+      },
+      "id": "nc75477976"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.58,
+        "place": "1 km NNW of Redwood Valley, CA",
+        "time": 1797210636460,
+        "updated": 1797212542467,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477956",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477956.geojson",
+        "felt": 6,
+        "cdi": 3.1,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 104,
+        "net": "nc",
+        "code": "75477956",
+        "ids": ",nc75477956,",
+        "sources": ",nc,",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 33,
+        "dmin": 0.03536,
+        "rms": 0.05,
+        "gap": 41,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.6 - 1 km NNW of Redwood Valley, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.207168579102,
+          39.2701683044434,
+          5.46000003814697
+        ]
+      },
+      "id": "nc75477956"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "50 km ENE of Maumere, Indonesia",
+        "time": 1797210272452,
+        "updated": 1797214035040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62h",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u62h.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u62h",
+        "ids": ",us7000u62h,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 4.41,
+        "rms": 1.15,
+        "gap": 123,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 50 km ENE of Maumere, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.619,
+          -8.4027,
+          180.084
+        ]
+      },
+      "id": "us7000u62h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 3.4,
+        "place": "70 km NE of Cruz Bay, U.S. Virgin Islands",
+        "time": 1797210188350,
+        "updated": 1797213425040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541528",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/pr71541528.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 178,
+        "net": "pr",
+        "code": "71541528",
+        "ids": ",us7000u62j,pr71541528,",
+        "sources": ",us,pr,",
+        "types": ",origin,phase-data,",
+        "nst": 13,
+        "dmin": 0.3504,
+        "rms": 0.15,
+        "gap": 284,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 3.4 - 70 km NE of Cruz Bay, U.S. Virgin Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.39,
+          18.8423333333333,
+          16.61
+        ]
+      },
+      "id": "pr71541528"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.94,
+        "place": "8 km WSW of Manhattan Beach, CA",
+        "time": 1797210038350,
+        "updated": 1797232500995,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589800",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41589800.geojson",
+        "felt": 85,
+        "cdi": 3.8,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 165,
+        "net": "ci",
+        "code": "41589800",
+        "ids": ",ci41589800,us7000u62f,",
+        "sources": ",ci,us,",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 115,
+        "dmin": 0.1019,
+        "rms": 0.27,
+        "gap": 99,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.9 - 8 km WSW of Manhattan Beach, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48817,
+          33.85517,
+          9.36
+        ]
+      },
+      "id": "ci41589800"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.5,
+        "place": "14 km SSE of Pearsall, Texas",
+        "time": 1797206457994,
+        "updated": 1797229221605,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ymzafk",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/tx2026ymzafk.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 96,
+        "net": "tx",
+        "code": "2026ymzafk",
+        "ids": ",tx2026ymzafk,",
+        "sources": ",tx,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 0.1,
+        "rms": 0.2,
+        "gap": 73,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.5 - 14 km SSE of Pearsall, Texas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.038,
+          28.769,
+          7.3453
+        ]
+      },
+      "id": "tx2026ymzafk"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.5,
+        "place": "13 km WSW of Cohoe, Alaska",
+        "time": 1797205873230,
+        "updated": 1797206044286,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqxhof",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yqxhof.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 96,
+        "net": "ak",
+        "code": "a2026yqxhof",
+        "ids": ",aka2026yqxhof,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 81,
+        "dmin": 0.5,
+        "rms": 0.8,
+        "gap": 44,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.5 - 13 km WSW of Cohoe, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.55,
+          60.335,
+          64.4
+        ]
+      },
+      "id": "aka2026yqxhof"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.7,
+        "place": "136 km W of Gold Beach, Oregon",
+        "time": 1797204969350,
+        "updated": 1797209912040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u628",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u628.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 112,
+        "net": "us",
+        "code": "7000u628",
+        "ids": ",us7000u628,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 37,
+        "dmin": 1.271,
+        "rms": 0.64,
+        "gap": 257,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.7 - 136 km W of Gold Beach, Oregon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.06,
+          42.246,
+          10
+        ]
+      },
+      "id": "us7000u628"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.2,
+        "place": "5 km ESE of Santa Catarina Roatina, Mexico",
+        "time": 1797199790202,
+        "updated": 1797214728903,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61z.geojson",
+        "felt": 22,
+        "cdi": 4.2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 425,
+        "net": "us",
+        "code": "7000u61z",
+        "ids": ",us7000u61z,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 66,
+        "dmin": 2.391,
+        "rms": 0.56,
+        "gap": 94,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.2 - 5 km ESE of Santa Catarina Roatina, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.4709,
+          16.2543,
+          10
+        ]
+      },
+      "id": "us7000u61z"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.8,
+        "place": "6 km N of Minto, Alaska",
+        "time": 1797199579890,
+        "updated": 1797207606040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yqtuqv",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yqtuqv.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 121,
+        "net": "ak",
+        "code": "a2026yqtuqv",
+        "ids": ",us7000u61w,aka2026yqtuqv,",
+        "sources": ",us,ak,",
+        "types": ",origin,phase-data,",
+        "nst": 55,
+        "dmin": 0.1,
+        "rms": 0.9,
+        "gap": 73,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.8 - 6 km N of Minto, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.37,
+          65.208,
+          9.9
+        ]
+      },
+      "id": "aka2026yqtuqv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "21 km ENE of Bagacay, Philippines",
+        "time": 1797199417115,
+        "updated": 1797204817040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61x.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u61x",
+        "ids": ",us7000u61x,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 39,
+        "dmin": 6.059,
+        "rms": 0.82,
+        "gap": 118,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 21 km ENE of Bagacay, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3263,
+          13.0392,
+          85.829
+        ]
+      },
+      "id": "us7000u61x"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.4,
+        "place": "73 km ENE of Dingxi, China",
+        "time": 1797196400947,
+        "updated": 1797223936912,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61t.geojson",
+        "felt": 6,
+        "cdi": 4,
+        "mmi": 6.435,
+        "alert": "yellow",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 652,
+        "net": "us",
+        "code": "7000u61t",
+        "ids": ",us7000u61t,",
+        "sources": ",us,",
+        "types": ",dyfi,ground-failure,impact-text,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 160,
+        "dmin": 1.359,
+        "rms": 0.73,
+        "gap": 18,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.4 - 73 km ENE of Dingxi, China"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3684,
+          35.8443,
+          10
+        ]
+      },
+      "id": "us7000u61t"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "52 km NW of Tom\u00e9, Chile",
+        "time": 1797193895879,
+        "updated": 1797195809040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61p.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u61p",
+        "ids": ",us7000u61p,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 1.657,
+        "rms": 0.64,
+        "gap": 147,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 52 km NW of Tom\u00e9, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.3616,
+          -36.2784,
+          35.597
+        ]
+      },
+      "id": "us7000u61p"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -55,7 +935,7 @@
         "mag": 5.4,
         "place": "266 km ESE of Attu Station, Alaska",
         "time": 1797191144514,
-        "updated": 1797195323354,
+        "updated": 1797198761124,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61d.geojson",
@@ -815,7 +1695,7 @@
         "mag": 5,
         "place": "212 km ESE of Yigo Village, Guam",
         "time": 1797152131659,
-        "updated": 1797174342999,
+        "updated": 1797217539982,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5zg.geojson",
@@ -1088,934 +1968,14 @@
         ]
       },
       "id": "aka2026ypqzfw"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3,
-        "place": "8 km NNW of Harding-Birch Lakes, Alaska",
-        "time": 1797145654971,
-        "updated": 1797195132309,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yppvjg",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yppvjg.geojson",
-        "felt": 4,
-        "cdi": 2.7,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 140,
-        "net": "ak",
-        "code": "a2026yppvjg",
-        "ids": ",aka2026yppvjg,us7000u5yx,",
-        "sources": ",ak,us,",
-        "types": ",dyfi,origin,phase-data,",
-        "nst": 73,
-        "dmin": 0.1,
-        "rms": 1.9,
-        "gap": 38,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.0 - 8 km NNW of Harding-Birch Lakes, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -146.689,
-          64.438,
-          5
-        ]
-      },
-      "id": "aka2026yppvjg"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.8,
-        "place": "49 km WNW of Anchor Point, Alaska",
-        "time": 1797144007883,
-        "updated": 1797147565040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypoxpc",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ypoxpc.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 121,
-        "net": "ak",
-        "code": "a2026ypoxpc",
-        "ids": ",us7000u5yp,aka2026ypoxpc,",
-        "sources": ",us,ak,",
-        "types": ",origin,phase-data,",
-        "nst": 100,
-        "dmin": 0.1,
-        "rms": 0.8,
-        "gap": 72,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.8 - 49 km WNW of Anchor Point, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.63,
-          59.959,
-          103
-        ]
-      },
-      "id": "aka2026ypoxpc"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.1,
-        "place": "234 km W of Adak, Alaska",
-        "time": 1797143683451,
-        "updated": 1797147398040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yu",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5yu.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 148,
-        "net": "us",
-        "code": "7000u5yu",
-        "ids": ",aka2026ypopnv,us7000u5yu,",
-        "sources": ",ak,us,",
-        "types": ",origin,phase-data,",
-        "nst": 19,
-        "dmin": 0.445,
-        "rms": 0.43,
-        "gap": 166,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.1 - 234 km W of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -179.9727,
-          51.5171,
-          10.4
-        ]
-      },
-      "id": "us7000u5yu"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3,
-        "place": "60 km S of Whites City, New Mexico",
-        "time": 1797142360985,
-        "updated": 1797143058166,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylpprj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/tx2026ylpprj.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 138,
-        "net": "tx",
-        "code": "2026ylpprj",
-        "ids": ",us7000u5yk,tx2026ylpprj,",
-        "sources": ",us,tx,",
-        "types": ",origin,phase-data,",
-        "nst": 46,
-        "dmin": 0.1,
-        "rms": 0.2,
-        "gap": 72,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.0 - 60 km S of Whites City, New Mexico"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.34,
-          31.627,
-          6.4075
-        ]
-      },
-      "id": "tx2026ylpprj"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.4,
-        "place": "233 km W of Adak, Alaska",
-        "time": 1797142270614,
-        "updated": 1797147271040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yq",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5yq.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 3.457,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 178,
-        "net": "us",
-        "code": "7000u5yq",
-        "ids": ",aka2026ypnymf,us7000u5yq,",
-        "sources": ",ak,us,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 19,
-        "dmin": 0.441,
-        "rms": 0.4,
-        "gap": 165,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.4 - 233 km W of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -179.9703,
-          51.5231,
-          13.657
-        ]
-      },
-      "id": "us7000u5yq"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "83 km SSE of Amahai, Indonesia",
-        "time": 1797141998071,
-        "updated": 1797143798040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5yi.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "7000u5yi",
-        "ids": ",us7000u5yi,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 42,
-        "dmin": 8.941,
-        "rms": 0.58,
-        "gap": 98,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 83 km SSE of Amahai, Indonesia"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          129.1467,
-          -4.0636,
-          115.297
-        ]
-      },
-      "id": "us7000u5yi"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.9,
-        "place": "28 km E of Atka, Alaska",
-        "time": 1797138159233,
-        "updated": 1797147138040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yt",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5yt.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 129,
-        "net": "us",
-        "code": "7000u5yt",
-        "ids": ",aka2026yplrah,us7000u5yt,",
-        "sources": ",ak,us,",
-        "types": ",origin,phase-data,",
-        "nst": 13,
-        "dmin": 0.214,
-        "rms": 0.64,
-        "gap": 185,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.9 - 28 km E of Atka, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.7887,
-          52.2045,
-          10
-        ]
-      },
-      "id": "us7000u5yt"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.4,
-        "place": "214 km WSW of Adak, Alaska",
-        "time": 1797135831667,
-        "updated": 1797145529366,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypkjlj",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ypkjlj.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 178,
-        "net": "ak",
-        "code": "a2026ypkjlj",
-        "ids": ",aka2026ypkjlj,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 24,
-        "dmin": 0.7,
-        "rms": 0.8,
-        "gap": 235,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.4 - 214 km WSW of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -179.263,
-          50.864,
-          7.3
-        ]
-      },
-      "id": "aka2026ypkjlj"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.14,
-        "place": "12 km NNE of Cabazon, CA",
-        "time": 1797134087830,
-        "updated": 1797191323269,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41589472.geojson",
-        "felt": 85,
-        "cdi": 3.1,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 178,
-        "net": "ci",
-        "code": "41589472",
-        "ids": ",ci41589472,",
-        "sources": ",ci,",
-        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 113,
-        "dmin": 0.06052,
-        "rms": 0.17,
-        "gap": 25,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.1 - 12 km NNE of Cabazon, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.738,
-          34.01767,
-          15.76
-        ]
-      },
-      "id": "ci41589472"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.6,
-        "place": "44 km W of Nanwalek, Alaska",
-        "time": 1797133406020,
-        "updated": 1797133625662,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypjajo",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ypjajo.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 104,
-        "net": "ak",
-        "code": "a2026ypjajo",
-        "ids": ",aka2026ypjajo,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 56,
-        "dmin": 0.3,
-        "rms": 0.6,
-        "gap": 98,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.6 - 44 km W of Nanwalek, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.7,
-          59.423,
-          72.6
-        ]
-      },
-      "id": "aka2026ypjajo"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.6,
-        "place": "80 km SSE of King Cove, Alaska",
-        "time": 1797128759291,
-        "updated": 1797144582694,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypglfm",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ypglfm.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 2.403,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 199,
-        "net": "ak",
-        "code": "a2026ypglfm",
-        "ids": ",aka2026ypglfm,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 58,
-        "dmin": 0.7,
-        "rms": 0.7,
-        "gap": 194,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.6 - 80 km SSE of King Cove, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -161.672,
-          54.443,
-          7
-        ]
-      },
-      "id": "aka2026ypglfm"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.9,
-        "place": "28 km SSW of Mendi, Papua New Guinea",
-        "time": 1797126715884,
-        "updated": 1797129330040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5xn.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 369,
-        "net": "us",
-        "code": "7000u5xn",
-        "ids": ",us7000u5xn,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 33,
-        "dmin": 4.668,
-        "rms": 0.67,
-        "gap": 74,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.9 - 28 km SSW of Mendi, Papua New Guinea"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.5522,
-          -6.381,
-          10
-        ]
-      },
-      "id": "us7000u5xn"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5,
-        "place": "Mariana Islands region",
-        "time": 1797124554844,
-        "updated": 1797189958182,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5xh.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 385,
-        "net": "us",
-        "code": "7000u5xh",
-        "ids": ",us7000u5xh,",
-        "sources": ",us,",
-        "types": ",event-sequence,oaf,origin,phase-data,",
-        "nst": 77,
-        "dmin": 14.828,
-        "rms": 0.8,
-        "gap": 83,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.0 - Mariana Islands region"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.9904,
-          21.783,
-          150.117
-        ]
-      },
-      "id": "us7000u5xh"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.8,
-        "place": "59 km S of Whites City, New Mexico",
-        "time": 1797123424365,
-        "updated": 1797124745574,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylfdsi",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/tx2026ylfdsi.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 121,
-        "net": "tx",
-        "code": "2026ylfdsi",
-        "ids": ",us7000u5xg,tx2026ylfdsi,",
-        "sources": ",us,tx,",
-        "types": ",origin,phase-data,",
-        "nst": 39,
-        "dmin": 0,
-        "rms": 0.2,
-        "gap": 72,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.8 - 59 km S of Whites City, New Mexico"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.408,
-          31.641,
-          5.0232
-        ]
-      },
-      "id": "tx2026ylfdsi"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.6,
-        "place": "27 km NE of Skwentna, Alaska",
-        "time": 1797121952382,
-        "updated": 1797122135530,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypcqtb",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ypcqtb.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 104,
-        "net": "ak",
-        "code": "a2026ypcqtb",
-        "ids": ",aka2026ypcqtb,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 60,
-        "dmin": 0.4,
-        "rms": 0.6,
-        "gap": 85,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.6 - 27 km NE of Skwentna, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.981,
-          62.14,
-          76.7
-        ]
-      },
-      "id": "aka2026ypcqtb"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.5,
-        "place": "36 km WNW of Ollag\u00fce, Chile",
-        "time": 1797121945551,
-        "updated": 1797124425040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5x9.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 312,
-        "net": "us",
-        "code": "7000u5x9",
-        "ids": ",us7000u5x9,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 39,
-        "dmin": 0.834,
-        "rms": 1.01,
-        "gap": 52,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.5 - 36 km WNW of Ollag\u00fce, Chile"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -68.6009,
-          -21.1518,
-          138.385
-        ]
-      },
-      "id": "us7000u5x9"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.4,
-        "place": "236 km W of Adak, Alaska",
-        "time": 1797120595925,
-        "updated": 1797124190040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xf",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5xf.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 3.402,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 178,
-        "net": "us",
-        "code": "7000u5xf",
-        "ids": ",aka2026ypbxgf,us7000u5xf,",
-        "sources": ",ak,us,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 17,
-        "dmin": 0.439,
-        "rms": 0.42,
-        "gap": 166,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.4 - 236 km W of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          179.9984,
-          51.5153,
-          10
-        ]
-      },
-      "id": "us7000u5xf"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.6,
-        "place": "78 km E of Ugashik, Alaska",
-        "time": 1797118518049,
-        "updated": 1797118785120,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ypatet.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 104,
-        "net": "ak",
-        "code": "a2026ypatet",
-        "ids": ",aka2026ypatet,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 38,
-        "dmin": 0.1,
-        "rms": 0.5,
-        "gap": 147,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.6 - 78 km E of Ugashik, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -156.104,
-          57.612,
-          108.8
-        ]
-      },
-      "id": "aka2026ypatet"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 3.7,
-        "place": "234 km WSW of Adak, Alaska",
-        "time": 1797116382669,
-        "updated": 1797124007040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xd",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5xd.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 3.778,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 211,
-        "net": "us",
-        "code": "7000u5xd",
-        "ids": ",aka2026yozojn,us7000u5xd,",
-        "sources": ",ak,us,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 17,
-        "dmin": 0.455,
-        "rms": 0.57,
-        "gap": 168,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 3.7 - 234 km WSW of Adak, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -179.9761,
-          51.5047,
-          10
-        ]
-      },
-      "id": "us7000u5xd"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "23 km NNE of Semboku, Japan",
-        "time": 1797113382379,
-        "updated": 1797116405040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ww",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ww.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000u5ww",
-        "ids": ",us7000u5ww,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.902,
-        "rms": 0.71,
-        "gap": 136,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 23 km NNE of Semboku, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          140.8495,
-          39.9016,
-          10
-        ]
-      },
-      "id": "us7000u5ww"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 5.3,
-        "place": "south of the Fiji Islands",
-        "time": 1797112323000,
-        "updated": 1797113004040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ws.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 432,
-        "net": "us",
-        "code": "7000u5ws",
-        "ids": ",us7000u5ws,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 30,
-        "dmin": 4.409,
-        "rms": 0.91,
-        "gap": 94,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 5.3 - south of the Fiji Islands"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          179.7949,
-          -25.3125,
-          513.848
-        ]
-      },
-      "id": "us7000u5ws"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.9,
-        "place": "14 km NNW of Lee Vining, CA",
-        "time": 1797112142500,
-        "updated": 1797187666927,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477451",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75477451.geojson",
-        "felt": 9,
-        "cdi": 2.5,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 132,
-        "net": "nc",
-        "code": "75477451",
-        "ids": ",nc75477451,nn00928164,us7000u5wr,",
-        "sources": ",nc,nn,us,",
-        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,",
-        "nst": 68,
-        "dmin": 0.3644,
-        "rms": 0.19,
-        "gap": 54,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.9 - 14 km NNW of Lee Vining, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.204330444336,
-          38.0625,
-          10.8199996948242
-        ]
-      },
-      "id": "nc75477451"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.8,
-        "place": "131 km WSW of Nikolski, Alaska",
-        "time": 1797110549748,
-        "updated": 1797123002893,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5wn.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": 3.65,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 354,
-        "net": "us",
-        "code": "7000u5wn",
-        "ids": ",aka2026yowijn,us7000u5wn,",
-        "sources": ",ak,us,",
-        "types": ",origin,phase-data,shakemap,",
-        "nst": 99,
-        "dmin": 1.205,
-        "rms": 0.78,
-        "gap": 122,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.8 - 131 km WSW of Nikolski, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.5318,
-          52.339,
-          48.68
-        ]
-      },
-      "id": "us7000u5wn"
     }
   ],
   "bbox": [
     -179.977,
-    -30.6675,
+    -60.3389,
     1.1,
-    179.9984,
-    64.792,
-    513.848
+    177.198,
+    65.208,
+    304.53
   ]
 }

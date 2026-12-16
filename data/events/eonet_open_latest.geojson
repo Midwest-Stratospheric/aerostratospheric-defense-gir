@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -165.5,
-          -11.8
+          -165.2,
+          -11.4
         ]
       },
       "properties": {
@@ -74,21 +74,6 @@
         "id": "EONET_27142",
         "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
         "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          72.8,
-          2.3
-        ]
-      },
-      "properties": {
-        "id": "EONET_26968",
-        "title": "Tropical Cyclone Kaani",
-        "categories": "Severe Storms"
       }
     },
     {
@@ -1500,7 +1485,22 @@
         "title": "Wildfire Merit Creek, Greene, Mississippi",
         "categories": "Wildfires"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.726667,
+          46.735
+        ]
+      },
+      "properties": {
+        "id": "EONET_24907",
+        "title": "Prescribed Fire Kelly Gulch RX, Lewis and Clark, Montana",
+        "categories": "Wildfires"
+      }
     }
   ],
-  "updated_utc": "2026-12-16T08:23:23.170630+00:00"
+  "updated_utc": "2026-12-16T16:46:58.756108+00:00"
 }

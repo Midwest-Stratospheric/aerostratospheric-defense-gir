@@ -1,905 +1,20 @@
 {
   "type": "FeatureCollection",
-  "count": 80,
+  "count": 20,
   "features": [
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.1575,
-          39.8539
+          -90.8716,
+          37.6919
         ]
       },
       "properties": {
-        "icao24": "a4b1c7",
-        "callsign": "EJA401  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.4002,
-          37.5416
-        ]
-      },
-      "properties": {
-        "icao24": "a35640",
-        "callsign": "LXJ314  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.7815,
-          40.1432
-        ]
-      },
-      "properties": {
-        "icao24": "ab5dd4",
-        "callsign": "UAL1220 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.1394,
-          39.5521
-        ]
-      },
-      "properties": {
-        "icao24": "ac7daf",
-        "callsign": "SWA889  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.8715,
-          39.8639
-        ]
-      },
-      "properties": {
-        "icao24": "abadd6",
-        "callsign": "SWA4960 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.1908,
-          37.8669
-        ]
-      },
-      "properties": {
-        "icao24": "ac2439",
-        "callsign": "SWA2797 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.965,
-          38.5957
-        ]
-      },
-      "properties": {
-        "icao24": "ad4395",
-        "callsign": "DAL1230 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.7538,
-          40.0584
-        ]
-      },
-      "properties": {
-        "icao24": "ac45ac",
-        "callsign": "DAL2612 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.8691,
-          38.6429
-        ]
-      },
-      "properties": {
-        "icao24": "a52c2d",
-        "callsign": "GTW432  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.5298,
-          39.1586
-        ]
-      },
-      "properties": {
-        "icao24": "ab148d",
-        "callsign": "N813AM  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.5253,
-          40.2908
-        ]
-      },
-      "properties": {
-        "icao24": "a3203e",
-        "callsign": "N300KL  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.0863,
-          38.5845
-        ]
-      },
-      "properties": {
-        "icao24": "abe09a",
-        "callsign": "SWA1090 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.0612,
-          40.9492
-        ]
-      },
-      "properties": {
-        "icao24": "a13af4",
-        "callsign": "DAL643  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.0541,
-          38.8196
-        ]
-      },
-      "properties": {
-        "icao24": "a0e6c6",
-        "callsign": "UAL2086 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.3579,
-          38.7378
-        ]
-      },
-      "properties": {
-        "icao24": "ac2813",
-        "callsign": "SWA2630 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.9634,
-          38.527
-        ]
-      },
-      "properties": {
-        "icao24": "a716f6",
-        "callsign": "DAL391  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.0249,
-          40.4234
-        ]
-      },
-      "properties": {
-        "icao24": "a3dc47",
-        "callsign": "DAL1207 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.2895,
-          39.731
-        ]
-      },
-      "properties": {
-        "icao24": "abf29f",
-        "callsign": "SWA4495 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.1443,
-          38.6811
-        ]
-      },
-      "properties": {
-        "icao24": "add66c",
-        "callsign": "DAL1541 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.8112,
-          39.0893
-        ]
-      },
-      "properties": {
-        "icao24": "aa269d",
-        "callsign": "EJA753  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.569,
-          40.6353
-        ]
-      },
-      "properties": {
-        "icao24": "a01112",
-        "callsign": "AAL16   ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.3673,
-          38.746
-        ]
-      },
-      "properties": {
-        "icao24": "a07f60",
-        "callsign": "EDV4926 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.9099,
-          37.9131
-        ]
-      },
-      "properties": {
-        "icao24": "a8741c",
-        "callsign": "PDT5860 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.8641,
-          38.7478
-        ]
-      },
-      "properties": {
-        "icao24": "a88819",
-        "callsign": "EJA649  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.9427,
-          38.6342
-        ]
-      },
-      "properties": {
-        "icao24": "ab385e",
-        "callsign": "AAL2757 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.9401,
-          37.8861
-        ]
-      },
-      "properties": {
-        "icao24": "a1babb",
-        "callsign": "ENY3957 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.8501,
-          40.0737
-        ]
-      },
-      "properties": {
-        "icao24": "a01805",
-        "callsign": "RPA4480 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.3423,
-          40.4832
-        ]
-      },
-      "properties": {
-        "icao24": "aaafd8",
-        "callsign": "SKW349Z ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.228,
-          40.7596
-        ]
-      },
-      "properties": {
-        "icao24": "ab6cc0",
-        "callsign": "JUS349  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.5484,
-          37.1047
-        ]
-      },
-      "properties": {
-        "icao24": "c0583f",
-        "callsign": "ACA1300 ",
-        "origin_country": "Canada"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.9984,
-          38.7817
-        ]
-      },
-      "properties": {
-        "icao24": "abaa0e",
-        "callsign": "SWA2241 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.1192,
-          38.8399
-        ]
-      },
-      "properties": {
-        "icao24": "a591d5",
-        "callsign": "SWA1386 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.8686,
-          38.4046
-        ]
-      },
-      "properties": {
-        "icao24": "ad0d65",
-        "callsign": "JAS940  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.3593,
-          38.7383
-        ]
-      },
-      "properties": {
-        "icao24": "ac41f3",
-        "callsign": "SWA3682 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.4854,
-          37.1442
-        ]
-      },
-      "properties": {
-        "icao24": "06a12d",
-        "callsign": "QTR22B  ",
-        "origin_country": "Qatar"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.2324,
-          37.8511
-        ]
-      },
-      "properties": {
-        "icao24": "a13651",
-        "callsign": "UAL1382 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.8188,
-          38.4267
-        ]
-      },
-      "properties": {
-        "icao24": "a48315",
-        "callsign": "DAL1677 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.2624,
-          37.7309
-        ]
-      },
-      "properties": {
-        "icao24": "ab7e80",
-        "callsign": "GLT8    ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.4844,
-          40.7406
-        ]
-      },
-      "properties": {
-        "icao24": "a3b398",
-        "callsign": "ENY3533 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.9748,
-          37.9636
-        ]
-      },
-      "properties": {
-        "icao24": "a7b057",
-        "callsign": "DAL660  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.0039,
-          37.3901
-        ]
-      },
-      "properties": {
-        "icao24": "ab772d",
-        "callsign": "DAL37   ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.9595,
-          40.3966
-        ]
-      },
-      "properties": {
-        "icao24": "a5354e",
-        "callsign": "N4347G  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.8876,
-          39.0224
-        ]
-      },
-      "properties": {
-        "icao24": "a427e3",
-        "callsign": "SUB47   ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.2494,
-          39.5576
-        ]
-      },
-      "properties": {
-        "icao24": "a6d9c3",
-        "callsign": "AAL883  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.8251,
-          39.4184
-        ]
-      },
-      "properties": {
-        "icao24": "a0a522",
-        "callsign": "UAL845  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.2374,
-          38.6695
-        ]
-      },
-      "properties": {
-        "icao24": "a5a888",
-        "callsign": "ASA517  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.278,
-          37.875
-        ]
-      },
-      "properties": {
-        "icao24": "a2e646",
-        "callsign": "SWA533  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.1985,
-          38.9405
-        ]
-      },
-      "properties": {
-        "icao24": "a7e906",
-        "callsign": "DAL2268 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.4243,
-          39.0517
-        ]
-      },
-      "properties": {
-        "icao24": "a438b0",
-        "callsign": "DAL2578 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.769,
-          37.5542
-        ]
-      },
-      "properties": {
-        "icao24": "a6eeb9",
-        "callsign": "JIA5492 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -88.1833,
-          37.1888
-        ]
-      },
-      "properties": {
-        "icao24": "a6dbf3",
-        "callsign": "DAL328  ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.2766,
-          39.7221
-        ]
-      },
-      "properties": {
-        "icao24": "acb2c2",
-        "callsign": "EDV4914 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.3649,
-          39.6189
-        ]
-      },
-      "properties": {
-        "icao24": "a3962d",
-        "callsign": "DAL2115 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.6823,
-          40.13
-        ]
-      },
-      "properties": {
-        "icao24": "ab68f9",
-        "callsign": "UAL8142 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.224,
-          40.1797
-        ]
-      },
-      "properties": {
-        "icao24": "ac763b",
-        "callsign": "SWA3378 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.6248,
-          38.2733
-        ]
-      },
-      "properties": {
-        "icao24": "ad3e16",
-        "callsign": "SWA4807 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -89.8319,
-          39.9207
-        ]
-      },
-      "properties": {
-        "icao24": "acd644",
-        "callsign": "UPS5684 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.638,
-          38.7127
-        ]
-      },
-      "properties": {
-        "icao24": "c01e1a",
-        "callsign": "FLE2626 ",
-        "origin_country": "Canada"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.959,
-          39.8056
-        ]
-      },
-      "properties": {
-        "icao24": "a56c19",
-        "callsign": "AAL1887 ",
-        "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -90.6797,
-          40.8006
-        ]
-      },
-      "properties": {
-        "icao24": "ad1218",
-        "callsign": "AAL1164 ",
-        "origin_country": "United States"
+        "icao24": "0d10fe",
+        "callsign": "VOI7820 ",
+        "origin_country": "Mexico"
       }
     },
     {
@@ -907,13 +22,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.7406,
-          38.6959
+          -86.8227,
+          37.8951
         ]
       },
       "properties": {
-        "icao24": "a06293",
-        "callsign": "N124AE  ",
+        "icao24": "a222bf",
+        "callsign": "AJT750  ",
         "origin_country": "United States"
       }
     },
@@ -922,13 +37,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.6981,
-          38.7834
+          -87.972,
+          40.1492
         ]
       },
       "properties": {
-        "icao24": "abf6ae",
-        "callsign": "DAL1675 ",
+        "icao24": "a39ab4",
+        "callsign": "DAL563  ",
         "origin_country": "United States"
       }
     },
@@ -937,13 +52,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.2713,
-          39.0608
+          -89.5128,
+          37.9011
         ]
       },
       "properties": {
-        "icao24": "a35a98",
-        "callsign": "ENY4105 ",
+        "icao24": "a379b3",
+        "callsign": "ABX860  ",
         "origin_country": "United States"
       }
     },
@@ -952,13 +67,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.9311,
-          40.8776
+          -88.2787,
+          38.3481
         ]
       },
       "properties": {
-        "icao24": "a697b5",
-        "callsign": "N5239Q  ",
+        "icao24": "aca3a0",
+        "callsign": "UPS942  ",
         "origin_country": "United States"
       }
     },
@@ -967,29 +82,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.7366,
-          40.4214
+          -90.2211,
+          37.6751
         ]
       },
       "properties": {
-        "icao24": "a0634c",
-        "callsign": "RPA4464 ",
+        "icao24": "aa7f23",
+        "callsign": "UAL2282 ",
         "origin_country": "United States"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -86.0168,
-          40.3524
-        ]
-      },
-      "properties": {
-        "icao24": "507c55",
-        "callsign": "UZB3506 ",
-        "origin_country": "Uzbekistan"
       }
     },
     {
@@ -997,13 +97,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.9943,
-          39.5519
+          -87.41,
+          38.0403
         ]
       },
       "properties": {
-        "icao24": "adcca0",
-        "callsign": "AAL1715 ",
+        "icao24": "aa2928",
+        "callsign": "CSB1600 ",
         "origin_country": "United States"
       }
     },
@@ -1012,13 +112,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.6296,
-          37.3926
+          -86.2887,
+          39.71
         ]
       },
       "properties": {
-        "icao24": "a4a5d2",
-        "callsign": "N399SK  ",
+        "icao24": "a24314",
+        "callsign": "FDX1703 ",
         "origin_country": "United States"
       }
     },
@@ -1027,14 +127,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.785,
-          38.4788
+          -86.9028,
+          39.328
         ]
       },
       "properties": {
-        "icao24": "ad22e1",
-        "callsign": "UAL1178 ",
-        "origin_country": "United States"
+        "icao24": "0d0b20",
+        "callsign": "VTM356  ",
+        "origin_country": "Mexico"
       }
     },
     {
@@ -1042,13 +142,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.9454,
-          38.9149
+          -87.3453,
+          37.284
         ]
       },
       "properties": {
-        "icao24": "a4dab6",
-        "callsign": "UAL2386 ",
+        "icao24": "a057b3",
+        "callsign": "FRG892  ",
         "origin_country": "United States"
       }
     },
@@ -1057,14 +157,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.6191,
-          37.1354
+          -89.4262,
+          39.9518
         ]
       },
       "properties": {
-        "icao24": "a937ab",
-        "callsign": "WUP693  ",
-        "origin_country": "United States"
+        "icao24": "0d0d52",
+        "callsign": "VTM941  ",
+        "origin_country": "Mexico"
       }
     },
     {
@@ -1072,13 +172,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.444,
-          37.3241
+          -88.03,
+          38.608
         ]
       },
       "properties": {
-        "icao24": "a5b923",
-        "callsign": "UPS3759 ",
+        "icao24": "add376",
+        "callsign": "JBU1524 ",
         "origin_country": "United States"
       }
     },
@@ -1087,13 +187,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.2876,
-          40.9372
+          -90.3671,
+          38.7438
         ]
       },
       "properties": {
-        "icao24": "aa51fe",
-        "callsign": "SKW6327 ",
+        "icao24": "a071c8",
+        "callsign": "DAL2666 ",
         "origin_country": "United States"
       }
     },
@@ -1102,13 +202,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.3395,
-          40.9212
+          -90.3672,
+          38.7442
         ]
       },
       "properties": {
-        "icao24": "ac813a",
-        "callsign": "SWA1231 ",
+        "icao24": "a09947",
+        "callsign": "DAL1609 ",
         "origin_country": "United States"
       }
     },
@@ -1117,13 +217,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.8485,
-          38.8129
+          -88.2206,
+          39.4355
         ]
       },
       "properties": {
-        "icao24": "acf486",
-        "callsign": "AAL674  ",
+        "icao24": "a098f6",
+        "callsign": "AAL3239 ",
         "origin_country": "United States"
       }
     },
@@ -1132,13 +232,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.4668,
-          38.4917
+          -86.0054,
+          38.4354
         ]
       },
       "properties": {
-        "icao24": "a4478d",
-        "callsign": "DAL1529 ",
+        "icao24": "a9cb47",
+        "callsign": "KII124  ",
         "origin_country": "United States"
       }
     },
@@ -1147,14 +247,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.0976,
-          40.9265
+          -86.7675,
+          39.8239
         ]
       },
       "properties": {
-        "icao24": "abd2e6",
-        "callsign": "DAL2388 ",
-        "origin_country": "United States"
+        "icao24": "0d0ec9",
+        "callsign": "VTM680  ",
+        "origin_country": "Mexico"
       }
     },
     {
@@ -1162,14 +262,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.8713,
-          39.9506
+          -90.3074,
+          38.389
         ]
       },
       "properties": {
-        "icao24": "a196f3",
-        "callsign": "ENY3648 ",
-        "origin_country": "United States"
+        "icao24": "0d0f49",
+        "callsign": "VIV187  ",
+        "origin_country": "Mexico"
       }
     },
     {
@@ -1177,13 +277,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.7678,
-          38.8591
+          -90.3634,
+          38.7427
         ]
       },
       "properties": {
-        "icao24": "a4cc95",
-        "callsign": "RPA4651 ",
+        "icao24": "a8ae3e",
+        "callsign": "AAL1010 ",
         "origin_country": "United States"
       }
     },
@@ -1192,13 +292,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.1908,
-          38.3677
+          -89.4659,
+          40.8452
         ]
       },
       "properties": {
-        "icao24": "ac90f3",
-        "callsign": "DAL2187 ",
+        "icao24": "a3bee4",
+        "callsign": "N340SF  ",
         "origin_country": "United States"
       }
     }

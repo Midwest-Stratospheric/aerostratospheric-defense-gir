@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-16T23:49:37.539126+00:00",
-  "ok": 14,
+  "generated_at_utc": "2026-12-17T12:34:12.929510+00:00",
+  "ok": 12,
   "total": 15,
   "results": [
     {
@@ -16,27 +16,25 @@
     },
     {
       "source": "eonet_events",
-      "ok": true,
-      "file": "eonet_open_latest.json",
-      "events": 100
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "eonet_geojson",
-      "ok": true,
-      "file": "eonet_open_latest.geojson",
-      "features": 100
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "usgs_quakes",
       "ok": true,
       "file": "usgs_quakes_2.5_day_latest.geojson",
-      "features": 42
+      "features": 36
     },
     {
       "source": "nws_alerts",
       "ok": true,
       "file": "nws_active_alerts_latest.geojson",
-      "count": 468
+      "count": 372
     },
     {
       "source": "sentinel2_stac",
@@ -78,7 +76,7 @@
       "source": "opensky_midwest",
       "ok": true,
       "file": "opensky_midwest_snapshot.geojson",
-      "count": 130
+      "count": 67
     },
     {
       "source": "osm_military_landuse",

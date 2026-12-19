@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T11:37:01Z",
+  "generated_at_utc": "2026-12-19T20:57:07Z",
   "tier": "open",
   "scope": "United States \u2014 public open-tier indicators only",
   "disclaimer": "NOT military DEFCON/FPCON or classified readiness.",
@@ -13,13 +13,13 @@
     },
     {
       "id": "usgs",
-      "level": "ORANGE",
-      "detail": "Max M7.1 in past-day open feed"
+      "level": "YELLOW",
+      "detail": "Max M5.7"
     },
     {
       "id": "uogw",
-      "level": "YELLOW",
-      "detail": "4 alert / 3 watch"
+      "level": "GREEN",
+      "detail": "UOGW quiet"
     },
     {
       "id": "flight_ops",

@@ -4,6 +4,37 @@
   "link": "https://eonet.gsfc.nasa.gov/api/v3/events",
   "events": [
     {
+      "id": "EONET_27376",
+      "title": "Tropical Cyclone 08P",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+      "closed": null,
+      "categories": [
+        {
+          "id": "severeStorms",
+          "title": "Severe Storms"
+        }
+      ],
+      "sources": [
+        {
+          "id": "JTWC",
+          "url": "https://www.metoc.navy.mil/jtwc/products/sh0827.tcw"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 35.0,
+          "magnitudeUnit": "kts",
+          "date": "2026-12-22T06:00:00Z",
+          "type": "Point",
+          "coordinates": [
+            -147.0,
+            -10.3
+          ]
+        }
+      ]
+    },
+    {
       "id": "EONET_27375",
       "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
       "description": null,
@@ -3078,37 +3109,6 @@
           "coordinates": [
             -119.470139,
             46.253671
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_25044",
-      "title": "Prescribed Fire Wolf A RX, Grant, Oregon",
-      "description": null,
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25044",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-ORMAF-002744"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 1620.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-24T14:39:00Z",
-          "type": "Point",
-          "coordinates": [
-            -118.7167,
-            44.1182
           ]
         }
       ]

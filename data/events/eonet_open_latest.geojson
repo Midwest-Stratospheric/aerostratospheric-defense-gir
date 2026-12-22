@@ -6,6 +6,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -93.79166667,
+          31.12416667
+        ]
+      },
+      "properties": {
+        "id": "EONET_27375",
+        "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+        "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -93.939825,
           29.692123
         ]
@@ -59,21 +74,6 @@
         "id": "EONET_27300",
         "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
         "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -165.7,
-          -10.5
-        ]
-      },
-      "properties": {
-        "id": "EONET_27088",
-        "title": "Tropical Cyclone Yani",
-        "categories": "Severe Storms"
       }
     },
     {
@@ -194,21 +194,6 @@
         "id": "EONET_27008",
         "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
         "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          68,
-          -21.4
-        ]
-      },
-      "properties": {
-        "id": "EONET_26869",
-        "title": "Tropical Cyclone Bertrand",
-        "categories": "Severe Storms"
       }
     },
     {
@@ -749,21 +734,6 @@
         "id": "EONET_25984",
         "title": "Prescribed Fire Dry Lake Hills Piles RX, Coconino, Arizona",
         "categories": "Wildfires"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          163.35,
-          -69.76
-        ]
-      },
-      "properties": {
-        "id": "EONET_25990",
-        "title": "Iceberg B22K",
-        "categories": "Sea and Lake Ice"
       }
     },
     {
@@ -1500,7 +1470,37 @@
         "title": "Wildfire Rafter 4B, Schleicher, Texas",
         "categories": "Wildfires"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.470139,
+          46.253671
+        ]
+      },
+      "properties": {
+        "id": "EONET_24905",
+        "title": "Wildfire SECOND STREET, Benton, Washington",
+        "categories": "Wildfires"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.7167,
+          44.1182
+        ]
+      },
+      "properties": {
+        "id": "EONET_25044",
+        "title": "Prescribed Fire Wolf A RX, Grant, Oregon",
+        "categories": "Wildfires"
+      }
     }
   ],
-  "updated_utc": "2026-12-21T14:27:56.545259+00:00"
+  "updated_utc": "2026-12-22T00:07:19.606937+00:00"
 }

@@ -270,6 +270,68 @@
       ]
     },
     {
+      "id": "EONET_27421",
+      "title": "Prescribed Fire RX - Spruce 2, Saguache, Colorado",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27421",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001976"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 579.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-15T10:30:00Z",
+          "type": "Point",
+          "coordinates": [
+            -106.524031,
+            38.001956
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EONET_27422",
+      "title": "Prescribed Fire RX - Spruce Stewardship Sub 1, Saguache, Colorado",
+      "description": null,
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27422",
+      "closed": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001975"
+        }
+      ],
+      "geometry": [
+        {
+          "magnitudeValue": 774.0,
+          "magnitudeUnit": "acres",
+          "date": "2026-12-14T12:10:00Z",
+          "type": "Point",
+          "coordinates": [
+            -106.37187,
+            38.032249
+          ]
+        }
+      ]
+    },
+    {
       "id": "EONET_27140",
       "title": "Wildfire Marsh 2, Yuma, Arizona",
       "description": "17 Miles N from Yuma, AZ",
@@ -3127,68 +3189,6 @@
           "coordinates": [
             -111.847278,
             35.281778
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24904",
-      "title": "Wildfire Rafter 4B, Schleicher, Texas",
-      "description": "8 Miles SE from Eldorado, TX",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24904",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-268989"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 2125.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-26T15:18:00Z",
-          "type": "Point",
-          "coordinates": [
-            -100.49806,
-            30.76633
-          ]
-        }
-      ]
-    },
-    {
-      "id": "EONET_24905",
-      "title": "Wildfire SECOND STREET, Benton, Washington",
-      "description": "1 Miles SE from Benton City, WA",
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_24905",
-      "closed": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-WAWFS-260847"
-        }
-      ],
-      "geometry": [
-        {
-          "magnitudeValue": 1151.0,
-          "magnitudeUnit": "acres",
-          "date": "2026-09-25T18:57:00Z",
-          "type": "Point",
-          "coordinates": [
-            -119.470139,
-            46.253671
           ]
         }
       ]

@@ -1,6 +1,6 @@
 # GIR Scientific Features Digest — 2026-12-24
 
-Generated: 2026-12-24T13:24:24Z
+Generated: 2026-12-24T22:33:45Z
 
 ## 1. Quality scorecard
 

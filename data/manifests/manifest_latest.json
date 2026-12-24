@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T13:24:24.609521+00:00",
+  "generated_at_utc": "2026-12-24T22:33:45.238624+00:00",
   "ok": 15,
   "total": 15,
   "results": [
@@ -8,8 +8,8 @@
       "ok": true,
       "file": "uogw_anomalies_latest.json",
       "counts": {
-        "total": 3,
-        "alert": 1,
+        "total": 4,
+        "alert": 2,
         "watch": 2,
         "info": 0
       }
@@ -30,13 +30,13 @@
       "source": "usgs_quakes",
       "ok": true,
       "file": "usgs_quakes_2.5_day_latest.geojson",
-      "features": 44
+      "features": 40
     },
     {
       "source": "nws_alerts",
       "ok": true,
       "file": "nws_active_alerts_latest.geojson",
-      "count": 437
+      "count": 387
     },
     {
       "source": "sentinel2_stac",
@@ -78,7 +78,7 @@
       "source": "opensky_midwest",
       "ok": true,
       "file": "opensky_midwest_snapshot.geojson",
-      "count": 79
+      "count": 116
     },
     {
       "source": "osm_military_landuse",

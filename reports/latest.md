@@ -1,5 +1,5 @@
 # Latest GIR Daily Executive Summary
 
-**Pointer:** [2026-12-24](daily/2026-12-24-gir-exec.md)
+**Pointer:** [2026-12-25](daily/2026-12-25-gir-exec.md)
 
 See `reports/daily/` for dated archives.

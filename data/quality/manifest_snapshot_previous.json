@@ -1,12 +1,18 @@
 {
-  "generated_at_utc": "2026-12-28T15:45:50.071895+00:00",
-  "ok": 14,
+  "generated_at_utc": "2026-12-29T01:32:53.444108+00:00",
+  "ok": 15,
   "total": 15,
   "results": [
     {
       "source": "uogw_anomalies",
-      "ok": false,
-      "error": "HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "file": "uogw_anomalies_latest.json",
+      "counts": {
+        "total": 0,
+        "alert": 0,
+        "watch": 0,
+        "info": 0
+      }
     },
     {
       "source": "eonet_events",
@@ -24,13 +30,13 @@
       "source": "usgs_quakes",
       "ok": true,
       "file": "usgs_quakes_2.5_day_latest.geojson",
-      "features": 45
+      "features": 32
     },
     {
       "source": "nws_alerts",
       "ok": true,
       "file": "nws_active_alerts_latest.geojson",
-      "count": 359
+      "count": 524
     },
     {
       "source": "sentinel2_stac",
@@ -48,7 +54,7 @@
       "source": "cisa_kev",
       "ok": true,
       "file": "cisa_kev_latest.json",
-      "count": 1867
+      "count": 1870
     },
     {
       "source": "ourairports_military_keywords",
@@ -72,7 +78,7 @@
       "source": "opensky_midwest",
       "ok": true,
       "file": "opensky_midwest_snapshot.geojson",
-      "count": 129
+      "count": 111
     },
     {
       "source": "osm_military_landuse",

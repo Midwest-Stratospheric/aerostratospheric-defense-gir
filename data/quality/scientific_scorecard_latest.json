@@ -1,20 +1,24 @@
 {
   "schema": "gir.scientific_scorecard.v1",
-  "generated_at_utc": "2026-12-29T14:40:25Z",
+  "generated_at_utc": "2026-12-29T23:14:14Z",
   "tier": "open",
-  "completeness_pct": 100.0,
-  "sources_ok": 15,
+  "completeness_pct": 80.0,
+  "sources_ok": 12,
   "sources_total": 15,
   "freshness": {
-    "manifest_generated_at_utc": "2026-12-29T14:40:24.938130+00:00",
+    "manifest_generated_at_utc": "2026-12-29T23:14:14.609856+00:00",
     "age_hours": 0.0,
     "score": 100.0,
     "label": "fresh"
   },
   "integrity_pct": 100.0,
-  "composite_score": 100.0,
+  "composite_score": 91.0,
   "grade": "A",
-  "failed_sources": [],
+  "failed_sources": [
+    "eonet_events",
+    "eonet_geojson",
+    "osm_military_landuse"
+  ],
   "notes": [
     "Composite = 0.45·completeness + 0.30·freshness + 0.25·integrity",
     "Research screening only — not an operational readiness certificate"

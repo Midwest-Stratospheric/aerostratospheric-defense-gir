@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T14:40:24.938130+00:00",
-  "ok": 15,
+  "generated_at_utc": "2026-12-29T23:14:14.609856+00:00",
+  "ok": 12,
   "total": 15,
   "results": [
     {
@@ -8,35 +8,33 @@
       "ok": true,
       "file": "uogw_anomalies_latest.json",
       "counts": {
-        "total": 0,
+        "total": 2,
         "alert": 0,
-        "watch": 0,
+        "watch": 2,
         "info": 0
       }
     },
     {
       "source": "eonet_events",
-      "ok": true,
-      "file": "eonet_open_latest.json",
-      "events": 100
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "eonet_geojson",
-      "ok": true,
-      "file": "eonet_open_latest.geojson",
-      "features": 100
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "usgs_quakes",
       "ok": true,
       "file": "usgs_quakes_2.5_day_latest.geojson",
-      "features": 29
+      "features": 32
     },
     {
       "source": "nws_alerts",
       "ok": true,
       "file": "nws_active_alerts_latest.geojson",
-      "count": 415
+      "count": 448
     },
     {
       "source": "sentinel2_stac",
@@ -54,7 +52,7 @@
       "source": "cisa_kev",
       "ok": true,
       "file": "cisa_kev_latest.json",
-      "count": 1870
+      "count": 1874
     },
     {
       "source": "ourairports_military_keywords",
@@ -78,13 +76,12 @@
       "source": "opensky_midwest",
       "ok": true,
       "file": "opensky_midwest_snapshot.geojson",
-      "count": 135
+      "count": 128
     },
     {
       "source": "osm_military_landuse",
-      "ok": true,
-      "file": "osm_military_landuse_il_sample.geojson",
-      "count": 10
+      "ok": false,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "firms",

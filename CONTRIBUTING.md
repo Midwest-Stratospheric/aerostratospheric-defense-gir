@@ -4,7 +4,7 @@ Thank you for interest in improving this open-tier Geospatial Information Reposi
 
 ## Scope
 
-This repository is **open-tier public data only**. We do **not** accept classified, FOUO, export-controlled, or partner-restricted content. If you have higher-tier material, discuss private channels via [contact](https://midwestsds.com/contact/).
+This repository is **open-tier public data only**. We do **not** accept classified, FOUO, export-controlled, or partner-restricted content. If you have higher-tier material, discuss private channels via [contact](https://www.aerostratospheric.com/contact/).
 
 ## Ways to contribute
 

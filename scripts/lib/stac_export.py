@@ -10,7 +10,7 @@ def stac_collection(collection_id: str = "gir-sentinel2-open-index", title: str 
         "license": "various — upstream Copernicus open data terms apply",
         "extent": {"spatial": {"bbox": [[-180, -90, 180, 90]]}, "temporal": {"interval": [[None, None]]}},
         "links": [],
-        "providers": [{"name": "Aerostratospheric / Midwest Stratospheric Data Systems", "roles": ["processor", "host"], "url": "https://midwestsds.com/"}],
+        "providers": [{"name": "Aerostratospheric / Midwest Stratospheric Data Systems", "roles": ["processor", "host"], "url": "https://www.aerostratospheric.com/"}],
     }
 
 def stac_item_from_index_row(row: dict[str, Any], collection_id: str) -> dict[str, Any]:

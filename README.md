@@ -5,22 +5,22 @@
 [![Daily automation](https://img.shields.io/badge/updates-twice%20daily%20UTC-00d4ff)](.github/workflows/daily-gir.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slategray.svg)](LICENSE)
 [![Open data only](https://img.shields.io/badge/data-public%20open%20tier-34d399)](docs/DATA_POLICY.md)
-[![SAM.gov](https://img.shields.io/badge/SAM.gov-registered-0f2744)](https://midwestsds.com/)
+[![SAM.gov](https://img.shields.io/badge/SAM.gov-registered-0f2744)](https://www.aerostratospheric.com/)
 [![Charts](https://img.shields.io/badge/charts-SVG%20in%20git-00d4ff)](docs/charts/)
 [![Reports](https://img.shields.io/badge/reports-daily%20exec-0ea5e9)](reports/latest.md)
 [![Contributing](https://img.shields.io/badge/contributing-welcome-8b5cf6)](CONTRIBUTING.md)
 
 > **In one sentence:** We automatically collect free, public map and hazard information, organize it, and save dated copies here — without secret military data.
 
-**Live web page:** [Defense GIR on midwestsds.com](https://midwestsds.com/aerostratospheric-defense-gir.html) · **Charts:** [docs/charts/](docs/charts/) · **Status JSON:** [data/status/](data/status/) · **Latest report:** [reports/latest.md](reports/latest.md) · **Data packages:** [docs/DATA_PACKAGES.md](docs/DATA_PACKAGES.md)
+**Live web page:** [Defense GIR on www.aerostratospheric.com](https://www.aerostratospheric.com/aerostratospheric-defense-gir.html) · **Charts:** [docs/charts/](docs/charts/) · **Status JSON:** [data/status/](data/status/) · **Latest report:** [reports/latest.md](reports/latest.md) · **Data packages:** [docs/DATA_PACKAGES.md](docs/DATA_PACKAGES.md)
 
 ---
 
 ## Operation Canis Major
 
-<img src="https://www.midwestsds.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
+<img src="https://www.aerostratospheric.com/images/operation-canis-major-patch.png" alt="Operation Canis Major patch" width="120" align="right">
 
-This project is part of [Operation Canis Major](https://www.midwestsds.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.midwestsds.com/operation-canis-major.html
+This project is part of [Operation Canis Major](https://www.aerostratospheric.com/operation-canis-major.html), often called Project Canis: Aerostratospheric's mission objective to provide open stratospheric and atmospheric research and data, unrestricted, to the public. Learn more: https://www.aerostratospheric.com/operation-canis-major.html
 
 ## What is this, in plain English?
 
@@ -64,7 +64,7 @@ Full map: **[docs/DATA_PACKAGES.md](docs/DATA_PACKAGES.md)** · Feature catalog:
 These examples are **open-tier** only. They describe realistic ways people and programs use this kind of public data—not targeting, not classified operations.
 
 ### 1. Morning open briefing for a small research team
-A Midwest balloon or environmental team opens the [GIR web page](https://midwestsds.com/aerostratospheric-defense-gir.html), checks the **US open status** strip (GREEN/YELLOW/…), skims the [latest exec report](reports/latest.md), and notes whether any **public research flight** is marked active in the flight log.
+A Midwest balloon or environmental team opens the [GIR web page](https://www.aerostratospheric.com/aerostratospheric-defense-gir.html), checks the **US open status** strip (GREEN/YELLOW/…), skims the [latest exec report](reports/latest.md), and notes whether any **public research flight** is marked active in the flight log.
 
 ### 2. “What can an uncleared partner already see?”
 Before a partner discussion, staff review the **Sentinel-2 index** and public hazard layers. That answers a simple question in lay terms: *which free satellite scenes and public alerts already exist for this region?*
@@ -183,11 +183,11 @@ Details: [docs/DAILY_AUTOMATION.md](docs/DAILY_AUTOMATION.md)
 
 | Resource | URL |
 |----------|-----|
-| Defense GIR page | https://midwestsds.com/aerostratospheric-defense-gir.html |
-| Defense Systems | https://midwestsds.com/aerostratospheric-defense-systems.html |
+| Defense GIR page | https://www.aerostratospheric.com/aerostratospheric-defense-gir.html |
+| Defense Systems | https://www.aerostratospheric.com/aerostratospheric-defense-systems.html |
 | Latest exec report | [reports/latest.md](reports/latest.md) |
 | Daily report archive | [reports/daily/](reports/daily/) |
 | Data packages guide | [docs/DATA_PACKAGES.md](docs/DATA_PACKAGES.md) |
-| Contact | https://midwestsds.com/contact/index.php?a=add |
+| Contact | https://www.aerostratospheric.com/contact/index.php?a=add |
 
 Aerostratospheric is a **registered SAM.gov entity**. Passive sensing · intelligence support · communications — **no kinetic weapons**. Open-tier data is not an official warning service alone.

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T23:20:23.566274+00:00",
+  "generated_at_utc": "2026-12-31T13:59:37.468203+00:00",
   "ok": 15,
   "total": 15,
   "results": [
@@ -36,7 +36,7 @@
       "source": "nws_alerts",
       "ok": true,
       "file": "nws_active_alerts_latest.geojson",
-      "count": 459
+      "count": 542
     },
     {
       "source": "sentinel2_stac",
@@ -78,7 +78,7 @@
       "source": "opensky_midwest",
       "ok": true,
       "file": "opensky_midwest_snapshot.geojson",
-      "count": 138
+      "count": 96
     },
     {
       "source": "osm_military_landuse",

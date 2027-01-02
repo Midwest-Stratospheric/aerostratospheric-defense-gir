@@ -1,6 +1,6 @@
 # GIR graphs (git markup)
 
-_Generated 2027-01-01 23:19 UTC from open-tier data. Mermaid only — no image binaries._
+_Generated 2027-01-02 13:10 UTC from open-tier data. Mermaid only — no image binaries._
 
 Regenerate:
 
@@ -32,7 +32,7 @@ flowchart TB
 
 ## Daily ingest status
 
-**Last run:** `2027-01-01T23:19:09.092834+00:00` · **15/15 sources OK**
+**Last run:** `2027-01-02T13:10:23.646433+00:00` · **15/15 sources OK**
 
 ```mermaid
 pie showData
@@ -77,14 +77,14 @@ pie showData
 
 ## USGS earthquakes (M2.5+, past day)
 
-**Events:** 43
+**Events:** 40
 
 ```mermaid
 xychart-beta
   title "Quake count by magnitude band"
   x-axis ["2.5-3.4", "3.5-4.4", "4.5-5.4", "5.5+"]
-  y-axis "Count" 0 --> 24
-  bar [24, 8, 11, 0]
+  y-axis "Count" 0 --> 19
+  bar [19, 8, 13, 0]
 ```
 
 ## Public keyword-flagged airfields by country
